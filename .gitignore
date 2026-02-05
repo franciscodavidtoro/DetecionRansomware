@@ -1,0 +1,31 @@
+/target/
+**/target/
+
+# Logs
+/logs/
+*.log
+
+# Rust/Cargo
+**/Cargo.lock
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets/env
+.env
+
+# Scripts output
+/scripts/*.pid
+
+# Binary outputs
+/*.exe
+/*.dll
+/*.so
+/*.dylib
